@@ -410,7 +410,5 @@ It combines deterministic rules + lightweight anomaly detection to balance expla
 
 ---
 
-## License
 
-Add your preferred license (`MIT`, `Apache-2.0`, etc.) before publishing.
 

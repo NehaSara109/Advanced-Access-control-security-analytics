@@ -36,7 +36,7 @@ This project analyzes CSV access logs and produces:
 - [Performance Notes](#performance-notes)
 - [Known Limitations](#known-limitations)
 - [Roadmap Ideas](#roadmap-ideas)
-- [License](#license)
+  
 
 ---
 

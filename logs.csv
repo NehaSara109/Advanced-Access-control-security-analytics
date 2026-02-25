@@ -1,0 +1,13 @@
+timestamp,card_id,access_status,room_number,user_type
+2026-02-24 08:05:00,C1001,granted,101,guest
+2026-02-24 08:07:00,C1002,granted,102,staff
+2026-02-24 09:15:00,C1003,denied,201,guest
+2026-02-24 09:16:00,C1003,denied,201,guest
+2026-02-24 09:17:00,C1003,denied,201,guest
+2026-02-24 09:18:00,C1003,denied,202,guest
+2026-02-24 09:19:00,C1003,denied,202,guest
+2026-02-24 01:20:00,C1004,granted,303,guest
+2026-02-24 01:22:00,C1004,granted,304,guest
+2026-02-24 11:40:00,M9001,granted,999,master
+2026-02-24 14:05:00,C1005,granted,110,staff
+2026-02-24 14:20:00,C1006,granted,120,guest
